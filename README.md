@@ -56,8 +56,8 @@
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/yllvar/farmquest-rpg.git
-cd farmquest-rpg
+git clone git@github.com:yllvar/FarmQuest-Centralized-Gamified-Yield-Farming.git
+cd /FarmQuest-Centralized-Gamified-Yield-Farming
 npm install
 ```
 
