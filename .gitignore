@@ -1,11 +1,10 @@
 # Dependencies
 node_modules/
 */node_modules/
+**/node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-package-lock.json
-yarn.lock
 
 # Environment variables
 .env
@@ -26,10 +25,10 @@ coverage/
 coverage.json
 *.tsbuildinfo
 
-# Hardhat files
+# Hardhat files (keep some for deployment)
 cache/
-artifacts/
-typechain-types/
+# artifacts/  # Keep artifacts for contract ABIs
+# typechain-types/  # Keep for TypeScript types
 
 # Supabase
 supabase/.temp/
@@ -71,3 +70,4 @@ Thumbs.db
 # Testing
 .nyc_output/
 coverage/
+node_modules
