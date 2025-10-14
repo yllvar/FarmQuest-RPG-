@@ -11,11 +11,6 @@
 
 > **Production-Ready** ✅ Complete BSC gamified farming dApp with immersive medieval RPG theming, Hero Farmers NFTs, and zone-based progression system.
 
-## 🎮 Live Demo
-
-- **Frontend**: [farmquest-rpg.vercel.app](https://farmquest-rpg.vercel.app) *(Replace with your URL)*
-- **Smart Contracts**: [BSCScan Testnet](https://testnet.bscscan.com) *(Add your contract addresses)*
-
 ## ✨ Features
 
 ### 🏰 **Hero's Tavern (Dashboard)**
