@@ -59,7 +59,7 @@
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/yourusername/farmquest-rpg.git
+git clone https://github.com/yllvar/farmquest-rpg.git
 cd farmquest-rpg
 npm install
 ```
