@@ -1,0 +1,33 @@
+{
+  "name": "Rare Boost NFT",
+  "description": "A Rare tier Boost NFT that provides a 1.3x multiplier to your farming APY. Enhanced yields for dedicated farmers.",
+  "image": "ipfs://QmPlaceholder/rare-boost.png",
+  "rarity": "Rare",
+  "multiplier": 130,
+  "xp_bonus": 150,
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Multiplier",
+      "value": "1.3x",
+      "display_type": "boost_percentage"
+    },
+    {
+      "trait_type": "XP Bonus",
+      "value": 150,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Advanced"
+    },
+    {
+      "trait_type": "Special Effect",
+      "value": "Increased Rewards"
+    }
+  ],
+  "external_url": "https://your-app.vercel.app/nfts"
+}

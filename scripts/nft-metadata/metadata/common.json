@@ -1,0 +1,29 @@
+{
+  "name": "Common Boost NFT",
+  "description": "A Common tier Boost NFT that provides a 1.1x multiplier to your farming APY. Start your journey to legendary status!",
+  "image": "ipfs://QmPlaceholder/common-boost.png",
+  "rarity": "Common",
+  "multiplier": 110,
+  "xp_bonus": 50,
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Multiplier",
+      "value": "1.1x",
+      "display_type": "boost_percentage"
+    },
+    {
+      "trait_type": "XP Bonus",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Starter"
+    }
+  ],
+  "external_url": "https://your-app.vercel.app/nfts"
+}

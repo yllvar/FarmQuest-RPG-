@@ -1,0 +1,18 @@
+{
+  "name": "nft-metadata-pipeline",
+  "version": "1.0.0",
+  "description": "Minimal NFT metadata upload and IPFS pinning",
+  "type": "module",
+  "scripts": {
+    "upload": "node push-nft-metadata.js",
+    "validate": "node validate-metadata.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.3",
+    "@pinata/sdk": "^2.1.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5"
+  }
+}
