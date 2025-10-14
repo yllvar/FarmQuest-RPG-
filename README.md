@@ -2,8 +2,10 @@
 
 **"Farm. Level Up. Conquer the Yieldverse."**
 
+<img width="746" height="583" alt="Screenshot 2025-10-14 at 21 34 01" src="https://github.com/user-attachments/assets/6b13c067-986b-43b4-9309-f38c52eaa6ee" />
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Solidity](https://img.shields.io/badge/Solidity-0.8.30-blue.svg)](https://soliditylang.org/)
+[![Solidity](https://img.shields.io/badge/Solidity-0.8.20-blue.svg)](https://soliditylang.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-14.1-black.svg)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue.svg)](https://www.typescriptlang.org/)
 
