@@ -95,7 +95,7 @@ Edit `.env`:
 ```bash
 # From Supabase Dashboard
 NEXT_PUBLIC_SUPABASE_URL=https://iihkpccagtjvztiecksb.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlpaGtwY2NhZ3Rqdnp0aWVja3NiIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2MDM0Njg1MiwiZXhwIjoyMDc1OTIyODUyfQ.-yuTd5lvtAxX8FeuyoODy7BEYzFiq7HMtq373Jy904o
+SUPABASE_SERVICE_ROLE_KEY=
 
 # Generate new secret
 WEBHOOK_SECRET=$(openssl rand -hex 32)
